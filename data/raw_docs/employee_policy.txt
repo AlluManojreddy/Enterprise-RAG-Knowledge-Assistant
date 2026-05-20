@@ -1,0 +1,7 @@
+Employees must follow company security policies.
+
+Remote work is allowed twice a week.
+
+Leave requests should be approved by managers.
+
+VPN access is mandatory for remote access.
